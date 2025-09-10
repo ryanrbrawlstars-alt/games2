@@ -1,0 +1,20 @@
+// script.js
+function showGame(game) {
+  const container = document.getElementById('game-container');
+  container.innerHTML = '';
+
+  if (game === 'clicker') {
+    let count = 0;
+    const btn = document.createElement('button');
+    btn.textContent = 'Click Me!';
+    btn.onclick = () => btn.textContent = `Clicks: ${++count}`;
+    container.appendChild(btn);
+  } 
+  else if (game === 'snake') {
+    container.textContent = 'Snake Game Coming Soon!';
+  }
+  else if (game === '2048') {
+    container.textContent = '2048 Game Coming Soon!';
+  }
+  else if (game === 'minesweeper') {
+    container.text
